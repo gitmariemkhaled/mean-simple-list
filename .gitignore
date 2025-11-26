@@ -1,0 +1,10 @@
+# Node modules
+/node_modules
+
+# Angular build output (dist)
+/angular-frontend/node_modules
+
+# Optional: If you don't want to include the dist folder in git (platform handles build)
+# If the hosting platform builds Angular, you can ignore the dist folder:
+/angular-frontend/dist
+# **ملاحظة:** إذا كانت منصة الاستضافة لا تنفذ 'ng build'، يجب عدم تجاهل مجلد 'dist'.
